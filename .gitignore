@@ -1,0 +1,21 @@
+# Local config (may hold a token)
+uvoice.json
+.env
+.env.*
+
+# Models, engine builds, toolchains, recordings and logs
+models/
+src/
+tools/
+staging/
+tmp/
+logs/
+samples/
+*.gguf
+*.wav
+*.mp3
+*.exe
+*.7z
+*.zip
+*.log
+setup-log.txt

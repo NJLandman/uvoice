@@ -1,0 +1,6 @@
+{
+  "port": 8765,
+  "token": "",
+  "threads": 4,
+  "max_upload_bytes": 52428800
+}

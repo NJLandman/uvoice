@@ -1,0 +1,9 @@
+uVoice
+Copyright (c) 2026 NJ Landman
+
+This software is released under the MIT License. See LICENSE.txt.
+
+uVoice uses Microsoft VibeASR.cpp and the VibeVoice-ASR-BitNet model,
+which are licensed under the MIT License by Microsoft Corporation.
+The original Microsoft licence text is in LICENSE.VibeASR.cpp and
+also in src\VibeASR.cpp\LICENSE.
